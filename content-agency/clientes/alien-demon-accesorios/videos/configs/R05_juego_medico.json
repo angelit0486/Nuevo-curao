@@ -1,0 +1,13 @@
+{"series": "¿MITO O VERDAD?", "juego": true,
+ "hook": ["¿Mito o verdad?", "ADIVINA"], "hook_sub": "antes de que salga el sello",
+ "items": [
+  {"tipo": "verdad", "mito": "“Sirve para el dolor crónico.”", "verdad": "En adultos hay evidencia concluyente o sustancial. Debe indicarlo un médico.", "fuente": "NASEM 2017, conclusión 4-1"},
+  {"tipo": "mito", "mito": "“Ayuda con la depresión.”", "verdad": "Evidencia limitada de que NO mejora síntomas depresivos en dolor crónico o esclerosis múltiple.", "fuente": "NASEM 2017, conclusión 4-18"},
+  {"tipo": "verdad", "mito": "“Ayuda con las náuseas por quimio.”", "verdad": "Evidencia concluyente con cannabinoides orales, es decir, medicamentos con receta.", "fuente": "NASEM 2017, conclusión 4-3"},
+  {"tipo": "mito", "mito": "“Fumarlo es igual que el medicamento.”", "verdad": "La mayoría de los estudios usaron medicamentos de cannabinoides, no la planta fumada.", "fuente": "Piomelli et al. (2017)"}
+ ],
+ "close_title": "Consulta a tu médico,", "close_title2": "no a un video.",
+ "cta": "Comenta cuántas adivinaste",
+ "legal": "En México los medicamentos de cannabis requieren receta.",
+ "disclaimer": "Contenido informativo para adultos. No es consejo médico.",
+ "brand": "ALIEN DEMON"}

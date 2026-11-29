@@ -1,0 +1,12 @@
+{"series": "MITOS Y VERDADES",
+ "hook": ["“Yo lo dejo", "CUANDO QUIERA”"], "hook_sub": "Esto dice la ciencia",
+ "items": [
+  {"mito": "“No genera dependencia.”", "verdad": "Hay evidencia sustancial: usar con más frecuencia se asocia con desarrollar uso problemático.", "fuente": "NASEM 2017, conclusión 13-1"},
+  {"mito": "“Empezar joven no importa.”", "verdad": "Hay evidencia sustancial: empezar a menor edad es un factor de riesgo de uso problemático.", "fuente": "NASEM 2017, conclusión 13-2(j)"},
+  {"mito": "“La potencia da igual.”", "verdad": "Más concentración de THC se asocia con mayor probabilidad de desarrollar trastorno por consumo.", "fuente": "NIDA (2024)"}
+ ],
+ "close_title": "Si sientes que ya no lo controlas,", "close_title2": "habla con un profesional.",
+ "cta": "Envíaselo a quien dice que lo deja cuando quiera",
+ "legal": "No es diagnóstico ni consejo médico.",
+ "disclaimer": "Contenido informativo para adultos. No es invitación al consumo.",
+ "brand": "ALIEN DEMON"}

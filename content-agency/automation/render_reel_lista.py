@@ -44,34 +44,45 @@ def wrap(d, text, f, maxw):
     if cur: lines.append(cur)
     return lines
 
-def item_frame(d, g, t0, t, i, n, it):
+def item_frame(d, g, t0, t, i, n, it, juego=False):
     lt = t - t0
-    # encabezado de número
-    d.text((90, 300), f"MITO {i + 1}/{n}", font=font("bold", 40), fill=GREEN)
-    # mito: aparece y luego se tacha
+    tipo = it.get("tipo", "mito")
+    REVEAL = 1.9
+    d.text((90, 300), (f"{i + 1}/{n}" if juego else f"MITO {i + 1}/{n}"), font=font("bold", 40), fill=GREEN)
     fm = font("bold", 66)
     lines = wrap(d, it["mito"], fm, W - 200)
     y = 420
-    a = ease(seg(lt, 0.0, 0.5))
+    a = ease(seg(lt, 0.0, 0.35))
+    dim = 0.55 * ease(seg(lt, REVEAL - 0.3, REVEAL + 0.1)) if tipo == "mito" else 0.0
     for ln in lines:
-        x, w = text_center(d, y, ln, fm, WHITE, a * (1 - 0.55 * ease(seg(lt, 1.6, 2.0))))
-        s = ease(seg(lt, 1.3, 1.9))
-        if s > 0: d.line([(x - 10, y + 44), (x - 10 + (w + 20) * s, y + 44)], fill=GREEN, width=8)
+        x, w = text_center(d, y, ln, fm, WHITE, a * (1 - dim))
+        s_ = ease(seg(lt, REVEAL - 0.6, REVEAL)) if not juego else ease(seg(lt, REVEAL, REVEAL + 0.4))
+        if s_ > 0:
+            yy = y + 44 if tipo == "mito" else y + 84
+            d.line([(x - 10, yy), (x - 10 + (w + 20) * s_, yy)], fill=GREEN, width=8)
         y += 84
-    # sello VERDAD + texto
-    if lt > 1.9:
+    if juego and 0.4 < lt < REVEAL:  # pregunta + cuenta regresiva
+        text_center(d, max(y + 80, 760), "¿MITO O VERDAD?", font("black", 76), GREEN)
+        text_center(g, max(y + 80, 760), "¿MITO O VERDAD?", font("black", 76), GREEN)
+        k = 3 - int((lt - 0.4) / ((REVEAL - 0.4) / 3))
+        text_center(d, max(y + 220, 900), str(max(1, k)), font("black", 160), WHITE)
+    if lt > REVEAL:
         vy = max(y + 70, 760)
-        ap = ease(seg(lt, 1.9, 2.3))
-        fv = font("black", 72); tw = d.textlength("VERDAD", font=fv); vx = (W - tw) / 2
+        ap = ease(seg(lt, REVEAL, REVEAL + 0.4))
+        label = ("MITO" if tipo == "mito" else "VERDAD") if juego else "VERDAD"
+        fv = font("black", 72); tw = d.textlength(label, font=fv); vx = (W - tw) / 2
         d.rectangle([vx - 30, vy - 8, vx + tw + 30, vy + 92], outline=GREEN, width=6)
         g.rectangle([vx - 30, vy - 8, vx + tw + 30, vy + 92], outline=GREEN, width=12)
-        d.text((vx, vy), "VERDAD", font=fv, fill=tuple(int(c * ap) for c in GREEN))
+        d.text((vx, vy), label, font=fv, fill=tuple(int(c * ap) for c in GREEN))
         ft = font("semi", 52); yy = vy + 150
-        for k, ln in enumerate(wrap(d, it["verdad"], ft, W - 200)):
-            text_center(d, yy, ln, ft, WHITE, ease(seg(lt, 2.2 + k * 0.12, 2.8 + k * 0.12))); yy += 68
-        text_center(d, max(yy + 40, 1500), "Fuente: " + it["fuente"], font("reg", 32), SILVER, ease(seg(lt, 2.8, 3.3)))
-    # barra de progreso inferior
+        for k2, ln in enumerate(wrap(d, it["verdad"], ft, W - 200)):
+            text_center(d, yy, ln, ft, WHITE, ease(seg(lt, REVEAL + 0.3 + k2 * 0.12, REVEAL + 0.9 + k2 * 0.12))); yy += 68
+        text_center(d, max(yy + 40, 1500), "Fuente: " + it["fuente"], font("reg", 32), SILVER, ease(seg(lt, REVEAL + 0.9, REVEAL + 1.4)))
     d.rectangle([90, 1640, 90 + (W - 180) * min(1, lt / ITEM_LEN), 1646], fill=GREEN)
+
+def fit_font(d, s, weight, size, maxw):
+    while size > 40 and d.textlength(s, font=font(weight, size)) > maxw: size -= 6
+    return font(weight, size)
 
 def frame(t, C):
     img, d = background(t); glow = Image.new("RGB", (W, H), BLACK); g = ImageDraw.Draw(glow)
@@ -79,18 +90,20 @@ def frame(t, C):
     n = len(C["items"])
     if t < HOOK_END:
         draw_tunnel(g, t)
-        a = ease(seg(t, 0.2, 1.0)); fh = font("black", 140)
+        a = ease(seg(t, 0.0, 0.3))
+        fh = fit_font(d, C["hook"][0], "black", 130, W - 160); f2 = fit_font(d, C["hook"][1], "black", 220, W - 160)
         text_center(d, 650, C["hook"][0], fh, WHITE, a)
-        text_center(d, 810, C["hook"][1], font("black", 220), GREEN, a); text_center(g, 810, C["hook"][1], font("black", 220), GREEN, a)
-        text_center(d, 1080, C["hook_sub"], font("semi", 56), WHITE, ease(seg(t, 0.9, 1.6)))
+        text_center(d, 820, C["hook"][1], f2, GREEN, a); text_center(g, 820, C["hook"][1], f2, GREEN, a)
+        text_center(d, 1090, C["hook_sub"], fit_font(d, C["hook_sub"], "semi", 56, W - 180), WHITE, ease(seg(t, 0.5, 1.0)))
     elif t < HOOK_END + n * ITEM_LEN:
         i = int((t - HOOK_END) // ITEM_LEN)
-        item_frame(d, g, HOOK_END + i * ITEM_LEN, t, i, n, C["items"][i])
+        item_frame(d, g, HOOK_END + i * ITEM_LEN, t, i, n, C["items"][i], C.get("juego", False))
     else:
         t0 = HOOK_END + n * ITEM_LEN; a = ease(seg(t, t0, t0 + 0.6))
-        text_center(d, 520, C["close_title"], font("black", 84), WHITE, a)
-        text_center(d, 620, C["close_title2"], font("black", 84), GREEN, a); text_center(g, 620, C["close_title2"], font("black", 84), GREEN, a)
-        text_center(d, 860, C["cta"], font("bold", 50), WHITE, ease(seg(t, t0 + 0.4, t0 + 1.0)))
+        f1 = fit_font(d, C["close_title"], "black", 84, W - 160); f2 = fit_font(d, C["close_title2"], "black", 84, W - 160)
+        text_center(d, 520, C["close_title"], f1, WHITE, a)
+        text_center(d, 620, C["close_title2"], f2, GREEN, a); text_center(g, 620, C["close_title2"], f2, GREEN, a)
+        text_center(d, 860, C["cta"], fit_font(d, C["cta"], "bold", 50, W - 180), WHITE, ease(seg(t, t0 + 0.4, t0 + 1.0)))
         text_center(d, 1120, C["brand"], font("black", 96), WHITE, ease(seg(t, t0 + 0.6, t0 + 1.2)))
         text_center(g, 1120, C["brand"], font("black", 96), GREEN, 0.5 * ease(seg(t, t0 + 0.6, t0 + 1.2)))
         ff = font("reg", 30); yy = 1380

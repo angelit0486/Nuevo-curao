@@ -1,0 +1,13 @@
+{"series": "LA LEY EN MÉXICO",
+ "hook": ["“Ya es legal", "EN MÉXICO”"], "hook_sub": "4 mitos que te pueden meter en problemas",
+ "items": [
+  {"mito": "“Ya es legal en México.”", "verdad": "Solo existe un permiso de COFEPRIS para autoconsumo de adultos. El Congreso no ha aprobado una regulación integral.", "fuente": "SCJN (RI 13/2025) · EFE (2026)"},
+  {"mito": "“Con permiso puedo vender.”", "verdad": "El permiso no autoriza vender, regalar, distribuir ni importar.", "fuente": "SCJN (RI 13/2025) · EFE (2026)"},
+  {"mito": "“Con permiso puedo manejar.”", "verdad": "El permiso prohíbe conducir u operar maquinaria bajo sus efectos.", "fuente": "SCJN (RI 13/2025)"},
+  {"mito": "“Vapear está permitido.”", "verdad": "La Constitución prohíbe los vapeadores desde la reforma publicada el 17 de enero de 2025.", "fuente": "SCJN (RI 13/2025)"}
+ ],
+ "close_title": "Infórmate antes,", "close_title2": "no después.",
+ "cta": "Guárdalo y compártelo con tu grupo",
+ "legal": "No es asesoría legal. Consulta la fuente oficial.",
+ "disclaimer": "Contenido informativo para adultos. No es invitación al consumo.",
+ "brand": "ALIEN DEMON"}

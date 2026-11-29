@@ -1,0 +1,22 @@
+{"duration": 34.0, "voice_offset": 0.6, "brand": "ALIEN DEMON",
+ "footer": "Contenido informativo para adultos. No es consejo médico ni invitación al consumo.",
+ "scenes": [
+  {"image": "../escenas_R07/img0.png", "t0": 0.0, "t1": 6.5, "zoom": [1.0, 1.22]},
+  {"image": "../escenas_R08/carretera.png", "t0": 6.5, "t1": 12.9, "zoom": [1.0, 1.18]},
+  {"image": "../escenas_R08/resonancia.png", "t0": 12.9, "t1": 24.3, "zoom": [1.15, 1.0], "pan": [0, 1]},
+  {"image": "../escenas_R08/hospital.png", "t0": 24.3, "t1": 29.9, "zoom": [1.0, 1.2]},
+  {"image": "../escenas_R07/img4.png", "t0": 29.9, "t1": 34.0, "zoom": [1.0, 1.4]}
+ ],
+ "captions": [
+  {"t0": 0.6, "t1": 1.6, "text": "*PARTE 2*", "size": 96},
+  {"t0": 2.1, "t1": 2.96, "text": "Respira…", "size": 84},
+  {"t0": 4.15, "t1": 5.86, "text": "Esto casi *nadie* lo sabe.", "size": 78},
+  {"t0": 6.52, "t1": 10.36, "text": "Aunque tengas *permiso de COFEPRIS*…", "source": "Fuente: SCJN (RI 13/2025)"},
+  {"t0": 11.18, "t1": 12.57, "text": "manejar sigue *prohibido*", "size": 82, "source": "Fuente: SCJN (RI 13/2025)"},
+  {"t0": 12.93, "t1": 15.04, "text": "En un estudio europeo…", "size": 76, "source": "Fuente: Di Forti et al., The Lancet Psychiatry (2019)"},
+  {"t0": 15.39, "t1": 19.43, "text": "usarlo *a diario* en *alta potencia*…", "source": "Fuente: Di Forti et al., The Lancet Psychiatry (2019)"},
+  {"t0": 20.02, "t1": 23.98, "text": "se asoció con casi *5 veces* más probabilidad de *psicosis*", "source": "Fuente: Di Forti et al., The Lancet Psychiatry (2019)"},
+  {"t0": 24.35, "t1": 29.09, "text": "En EE. UU., vapes con THC de fuentes informales: *más de 2,800 hospitalizados* y *68 muertes*", "size": 64, "source": "Fuente: CDC, brote EVALI (2020)"},
+  {"t0": 29.91, "t1": 30.35, "text": "Quédate.", "size": 90}
+ ],
+ "cta": {"t0": 30.6, "line1": "Mañana", "line2": "PARTE 3"}}

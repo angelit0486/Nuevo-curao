@@ -44,6 +44,14 @@ def vignette():
         VIG = np.clip(1.15 - 0.55 * r ** 1.6, 0.25, 1.0)[..., None]
     return VIG
 
+BAND = None
+def caption_band():
+    global BAND
+    if BAND is None:
+        y = np.arange(H, dtype=np.float32); g = np.exp(-((y - 1200) / 300.0) ** 2)
+        BAND = (1 - 0.5 * g)[:, None, None]
+    return BAND
+
 def caption(img, text, a, y=1180, size=70):
     if a <= 0: return
     f = font("semi", size); layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
@@ -75,6 +83,7 @@ def frame(t, C):
     arr = np.asarray(img, dtype=np.float32)
     arr = arr * (0.92 + 0.05 * math.sin(t * 2 * math.pi / 5.5))  # pulso de luz lento
     arr = arr * vignette()
+    arr = arr * caption_band()  # franja oscura suave detrás de los subtítulos
     if t < 0.8: arr *= smooth(t / 0.8)
     img = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA")
     for c in C["captions"]:

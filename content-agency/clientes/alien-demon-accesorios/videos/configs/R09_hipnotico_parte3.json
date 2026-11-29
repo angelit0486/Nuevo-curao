@@ -1,0 +1,22 @@
+{"duration": 31.4, "voice_offset": 0.6, "brand": "ALIEN DEMON",
+ "footer": "Contenido informativo para adultos. No es consejo médico ni invitación al consumo.",
+ "scenes": [
+  {"image": "../escenas_R07/img0.png", "t0": 0.0, "t1": 4.7, "zoom": [1.0, 1.2]},
+  {"image": "../escenas_R09/reloj.png", "t0": 4.7, "t1": 15.9, "zoom": [1.0, 1.2]},
+  {"image": "../escenas_R09/medicina.png", "t0": 15.9, "t1": 24.3, "zoom": [1.15, 1.0], "pan": [1, 0]},
+  {"image": "../escenas_R09/oftalmologia.png", "t0": 24.3, "t1": 27.3, "zoom": [1.0, 1.15]},
+  {"image": "../escenas_R07/img4.png", "t0": 27.3, "t1": 31.4, "zoom": [1.0, 1.4]}
+ ],
+ "captions": [
+  {"t0": 0.6, "t1": 2.38, "text": "*PARTE 3* · la última", "size": 88},
+  {"t0": 3.12, "t1": 3.84, "text": "Respira…", "size": 84},
+  {"t0": 4.77, "t1": 7.16, "text": "Esto dice la ciencia sobre la *dependencia*", "size": 72},
+  {"t0": 7.68, "t1": 9.35, "text": "Entre más *seguido* se usa…", "size": 78, "source": "Fuente: NASEM 2017, conclusión 13-1"},
+  {"t0": 9.74, "t1": 12.26, "text": "más aumenta el riesgo de *uso problemático*", "source": "Fuente: NASEM 2017, conclusión 13-1"},
+  {"t0": 12.95, "t1": 15.26, "text": "Y empezar *más joven*… también lo aumenta", "source": "Fuente: NASEM 2017, conclusión 13-2(j)"},
+  {"t0": 16.14, "t1": 16.98, "text": "¿Y lo *medicinal*?", "size": 84},
+  {"t0": 17.88, "t1": 20.89, "text": "Hay evidencia fuerte para las *náuseas por quimioterapia*…", "source": "Fuente: NASEM 2017, conclusión 4-3"},
+  {"t0": 21.32, "t1": 23.8, "text": "pero con *medicamentos*, no fumándolo", "source": "Fuente: NASEM 2017, conclusión 4-3"},
+  {"t0": 24.35, "t1": 26.53, "text": "Y para el glaucoma… *no funciona*", "size": 78, "source": "Fuente: NASEM 2017, conclusión 4-14"}
+ ],
+ "cta": {"t0": 27.42, "line1": "Esto apenas empieza", "line2": "SÍGUEME"}}

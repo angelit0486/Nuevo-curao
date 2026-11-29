@@ -1,0 +1,13 @@
+{"series": "¿MITO O VERDAD?", "juego": true,
+ "hook": ["¿Mito o verdad?", "ADIVINA"], "hook_sub": "la ciencia te va a sorprender",
+ "items": [
+  {"tipo": "mito", "mito": "“Fumarlo causa cáncer de pulmón.”", "verdad": "Evidencia moderada de que NO hay asociación. Ojo: el uso prolongado sí se asocia con más tos y bronquitis.", "fuente": "NASEM 2017, conclusión 5-1"},
+  {"tipo": "verdad", "mito": "“Puede ayudar con el dolor crónico.”", "verdad": "En adultos hay evidencia concluyente o sustancial.", "fuente": "NASEM 2017, conclusión 4-1"},
+  {"tipo": "verdad", "mito": "“Puede mejorar el sueño.”", "verdad": "Evidencia moderada a corto plazo en personas con dolor crónico, fibromialgia, apnea o esclerosis múltiple.", "fuente": "NASEM 2017, conclusión 4-19"},
+  {"tipo": "mito", "mito": "“Te puedes morir de una sobredosis solo de cannabis.”", "verdad": "Es poco probable. Pero consumir de más sí puede causar ansiedad, pánico o vómito.", "fuente": "CDC, preguntas frecuentes (2025)"}
+ ],
+ "close_title": "Ni demonio ni milagro:", "close_title2": "datos.",
+ "cta": "Comenta cuántas adivinaste",
+ "legal": "Información basada en revisiones científicas.",
+ "disclaimer": "Contenido para adultos. No es consejo médico.",
+ "brand": "ALIEN DEMON"}

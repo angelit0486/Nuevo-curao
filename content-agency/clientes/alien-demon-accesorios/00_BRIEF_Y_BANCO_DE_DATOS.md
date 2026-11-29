@@ -81,3 +81,16 @@ Matiz clave citado por miembros del comité: la mayoría de los estudios evaluar
 | La extracción casera con butano ha causado incendios, explosiones y quemaduras graves. | NIDA (2020), mismo documento |
 | El uso diario de cannabis de alta potencia (THC ≥10%) se asoció con 4.8 veces más probabilidad de trastorno psicótico frente a no usar (OR ajustado 4.8, IC 2.5–6.3). | Di Forti et al., *The Lancet Psychiatry* (2019): https://pubmed.ncbi.nlm.nih.gov/30902669/ |
 | Brote EVALI en EE. UU.: 2,807 hospitalizados o muertes y 68 muertes (al 18/02/2020). Ligado sobre todo a productos de vapeo con THC de fuentes informales; la vitamina E acetato fue la principal causa identificada. | CDC (archivo), 25/02/2020: https://archive.cdc.gov/www_cdc_gov/tobacco/basic_information/e-cigarettes/severe-lung-disease.html |
+
+### Datos para el público consumidor — verificado 2026-11-29
+| Dato | Fuente |
+|---|---|
+| Evidencia moderada de que NO hay asociación estadística entre fumar cannabis y la incidencia de cáncer de pulmón (5-1) ni de cáncer de cabeza y cuello (5-2). | NASEM 2017, cap. 5: https://ncbi.nlm.nih.gov/books/NBK425761/box/box_5-1/ |
+| Evidencia moderada de mejora del sueño a corto plazo en apnea, fibromialgia, dolor crónico y esclerosis múltiple (principalmente nabiximols) (4-19). | NASEM 2017, conclusiones |
+| Los comestibles tardan de 30 min a 2 horas en hacer efecto y sus efectos pueden durar más de lo esperado. | CDC (15/02/2024): https://www.cdc.gov/cannabis/health-effects/poisoning.html |
+| Los comestibles alcanzan su pico alrededor de 4 horas y pueden durar hasta 24 horas. Consejo: "empieza bajo y ve lento". | JAMA Internal Medicine (28/05/2024): https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2818892 |
+| Una sobredosis mortal solo por cannabis es poco probable, aunque consumir de más puede causar confusión, ansiedad, pánico o vómito. Combinarlo con alcohol u otras sustancias aumenta el riesgo. | CDC FAQ (31/01/2025): https://www.cdc.gov/cannabis/faq/index.html |
+| Guardar los productos bajo llave, lejos de niños y mascotas: las intoxicaciones infantiles han aumentado donde se legalizó el uso adulto. | CDC (2024), mismo enlace |
+| El 15 de marzo de 1920 se publicó el decreto "Disposiciones sobre el cultivo y comercio de productos que degeneran la raza" (presidencia de Carranza), inspirado en ideas de eugenesia; prohibió el cultivo y comercio de marihuana. | Revista Ciencias UNAM; CASEDE (2020); UNAM-IIJ |
+| El decreto de 1920 prohibió también los usos medicinales que permitía el Código de Salubridad de 1902. | Schievenini, URVIO 13 (2013): https://doi.org/10.17141/urvio.13.2013.1181 |
+| La primera prohibición local en el México independiente fue en el Distrito Federal, en 1869. El estigma se asociaba a clases populares, el ejército y las cárceles. | UNAM-IIJ (2024), citando a Schievenini y Pérez Montfort |

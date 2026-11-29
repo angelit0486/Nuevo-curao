@@ -96,3 +96,20 @@ Horarios: lun–vie a las 19:00 y sáb a las 12:00 `[PROBAR]`. Ajústalos despu�
 - Cada dato lleva su fuente, y nada se inventa.
 - Sin ganchos engañosos: el video siempre cumple lo que promete el gancho.
 - No se compran seguidores ni se usan pods de engagement, porque Instagram los detecta y castiga la cuenta.
+
+## 9. Ajuste de tono: atraer a quien ya consume (desde el 29/11/2026)
+**Principio:** hablarle a la banda que ya sabe **como igual**, no como autoridad que regaña. Para atraer a quien consume, que sienta que la cuenta está de su lado.
+| Antes (espanta) | Ahora (atrae) |
+|---|---|
+| "Riesgos", "peligro", "advertencia" | "Lo que sí dice la ciencia", "para cuidarte", "errores que hasta los que saben cometen" |
+| Solo malas noticias | También buenas noticias con evidencia (cáncer de pulmón: sin asociación; dolor crónico y sueño: evidencia) |
+| Tono clínico | Tono de compa: "banda", "chelas", "el compa que siempre se come otro" |
+| Mitos negativos | Cultura e historia (la prohibición de 1920 y su estigma), que generan orgullo e identidad |
+
+**Nuevos pilares:**
+1. **Historia y cultura** (prohibición de 1920, estigma, cómo cambió la ley): genera identidad y se comparte mucho.
+2. **La ciencia sin prejuicios**: buenas y malas noticias, siempre con su nivel de evidencia.
+3. **Para cuidarte**: reducción de riesgos sin sermón, en formato de "errores comunes".
+4. **Tus derechos**: qué permite el permiso de COFEPRIS y qué cambió en 2026.
+
+**Sigue fijo:** sin mostrar consumo, sin invitar a comprar, sin dosis exactas, cuenta +18 y fuentes en todo. No es por espantar: es lo que evita que Instagram baje el alcance o suspenda la cuenta, y eso es lo que más seguidores te costaría.
